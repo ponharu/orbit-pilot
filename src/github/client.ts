@@ -379,20 +379,6 @@ export class GitHubClient {
     return JSON.parse(result.stdout) as T;
   }
 
-  private async runGhJsonAllowing<T>(args: string[], cwd: string, allowedExitCodes: number[]): Promise<T> {
-    const result = await runShell(['gh', ...args].map(shellEscape).join(' '), { cwd });
-
-    if (result.exitCode !== 0 && !allowedExitCodes.includes(result.exitCode)) {
-      throw new Error(result.stderr || result.stdout || `gh command failed: ${args.join(' ')}`);
-    }
-
-    if (result.stdout.trim().length === 0) {
-      return [] as T;
-    }
-
-    return JSON.parse(result.stdout) as T;
-  }
-
   private async runGhText(args: string[], cwd: string): Promise<string> {
     const result = await runShell(['gh', ...args].map(shellEscape).join(' '), { cwd });
 
