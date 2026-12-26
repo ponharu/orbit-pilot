@@ -446,10 +446,6 @@ export class RuntimeRegistry {
     return Math.max(2, this.config.maxConcurrentRunsPerRepo * 4);
   }
 
-  private state(repoOrTarget: string, issueNumber: number) {
-    return this.stateByKey(issueKey(repoOrTarget, issueNumber));
-  }
-
   private stateByKey(key: string) {
     const existing = this.issueState.get(key);
     if (existing) {
