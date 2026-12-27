@@ -61,7 +61,7 @@
     "@semantic-release/release-notes-generator": "14.1.1",
     "@types/bun": "1.5.0",
     "@types/node": "26.6.12",
-    "conventional-changelog-conventionalcommits": "10.4.1",
+    "conventional-changelog-conventionalcommits": "10.4.3",
     "lefthook": "2.3.3",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
