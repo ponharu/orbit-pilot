@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@octokit/graphql": "9.0.6",
-    "@openai/codex-sdk": "0.179.0",
+    "@openai/codex-sdk": "0.180.0",
     "smol-toml": "1.9.1",
     "zod": "4.6.7"
   },
@@ -63,8 +63,8 @@
     "@types/node": "26.6.12",
     "conventional-changelog-conventionalcommits": "10.4.3",
     "lefthook": "2.3.3",
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "semantic-release": "25.0.9",
     "typescript": "7.1.2"
   },
